@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   fill="none"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="logo-icon.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="12.882602"
+     inkscape:cx="25.421884"
+     inkscape:cy="11.488363"
+     inkscape:window-width="1280"
+     inkscape:window-height="670"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10" />
+  <path
+     d="M0 8.42105C0 3.77023 3.77023 0 8.42105 0H23.5789C28.2298 0 32 3.77023 32 8.42105V23.5789C32 28.2298 28.2298 32 23.5789 32H8.42105C3.77023 32 0 28.2298 0 23.5789V8.42105Z"
+     fill="#465FFF"
+     id="path1" />
+  <defs
+     id="defs10">
+    <rect
+       x="2.7444254"
+       y="4.7204117"
+       width="12.075472"
+       height="13.283019"
+       id="rect10" />
+    <filter
+       id="filter0_d_1884_16361"
+       x="7.42383"
+       y="6.2373"
+       width="5.36841"
+       height="20.5264"
+       filterUnits="userSpaceOnUse"
+       color-interpolation-filters="sRGB">
+      <feFlood
+         flood-opacity="0"
+         result="BackgroundImageFix"
+         id="feFlood4" />
+      <feColorMatrix
+         in="SourceAlpha"
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+         result="hardAlpha"
+         id="feColorMatrix4" />
+      <feOffset
+         dy="0.5"
+         id="feOffset4" />
+      <feGaussianBlur
+         stdDeviation="0.5"
+         id="feGaussianBlur4" />
+      <feComposite
+         in2="hardAlpha"
+         operator="out"
+         id="feComposite4" />
+      <feColorMatrix
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"
+         id="feColorMatrix5" />
+      <feBlend
+         mode="normal"
+         in2="BackgroundImageFix"
+         result="effect1_dropShadow_1884_16361"
+         id="feBlend5" />
+      <feBlend
+         mode="normal"
+         in="SourceGraphic"
+         in2="effect1_dropShadow_1884_16361"
+         result="shape"
+         id="feBlend6" />
+    </filter>
+    <filter
+       id="filter1_d_1884_16361"
+       x="13.7422"
+       y="12.9727"
+       width="5.36841"
+       height="13.7891"
+       filterUnits="userSpaceOnUse"
+       color-interpolation-filters="sRGB">
+      <feFlood
+         flood-opacity="0"
+         result="BackgroundImageFix"
+         id="feFlood6" />
+      <feColorMatrix
+         in="SourceAlpha"
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+         result="hardAlpha"
+         id="feColorMatrix6" />
+      <feOffset
+         dy="0.5"
+         id="feOffset6" />
+      <feGaussianBlur
+         stdDeviation="0.5"
+         id="feGaussianBlur6" />
+      <feComposite
+         in2="hardAlpha"
+         operator="out"
+         id="feComposite6" />
+      <feColorMatrix
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"
+         id="feColorMatrix7" />
+      <feBlend
+         mode="normal"
+         in2="BackgroundImageFix"
+         result="effect1_dropShadow_1884_16361"
+         id="feBlend7" />
+      <feBlend
+         mode="normal"
+         in="SourceGraphic"
+         in2="effect1_dropShadow_1884_16361"
+         result="shape"
+         id="feBlend8" />
+    </filter>
+    <filter
+       id="filter2_d_1884_16361"
+       x="20.0547"
+       y="8.76172"
+       width="5.36841"
+       height="18"
+       filterUnits="userSpaceOnUse"
+       color-interpolation-filters="sRGB">
+      <feFlood
+         flood-opacity="0"
+         result="BackgroundImageFix"
+         id="feFlood8" />
+      <feColorMatrix
+         in="SourceAlpha"
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+         result="hardAlpha"
+         id="feColorMatrix8" />
+      <feOffset
+         dy="0.5"
+         id="feOffset8" />
+      <feGaussianBlur
+         stdDeviation="0.5"
+         id="feGaussianBlur8" />
+      <feComposite
+         in2="hardAlpha"
+         operator="out"
+         id="feComposite8" />
+      <feColorMatrix
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"
+         id="feColorMatrix9" />
+      <feBlend
+         mode="normal"
+         in2="BackgroundImageFix"
+         result="effect1_dropShadow_1884_16361"
+         id="feBlend9" />
+      <feBlend
+         mode="normal"
+         in="SourceGraphic"
+         in2="effect1_dropShadow_1884_16361"
+         result="shape"
+         id="feBlend10" />
+    </filter>
+    <rect
+       x="2.7444253"
+       y="4.7204118"
+       width="12.075472"
+       height="13.283019"
+       id="rect10-8" />
+    <rect
+       x="2.7444253"
+       y="4.7204118"
+       width="12.075472"
+       height="13.283019"
+       id="rect10-4" />
+  </defs>
+  <text
+     xml:space="preserve"
+     id="text10"
+     style="font-weight:bold;font-size:10.6667px;font-family:'Nimbus Sans';-inkscape-font-specification:'Nimbus Sans Bold';text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect10);fill:#ffffff"
+     transform="matrix(1.2357404,0,0,1.2357404,-1.9551462,-2.2998862)"><tspan
+       x="4.3395449"
+       y="13.830065"
+       id="tspan2">М</tspan></text>
+  <text
+     xml:space="preserve"
+     id="text10-7"
+     style="font-weight:bold;font-size:10.6667px;font-family:'Nimbus Sans';-inkscape-font-specification:'Nimbus Sans Bold';text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect10-8);display:inline;fill:#ffffff"
+     transform="matrix(1.2990654,0,0,1.2990654,12.119597,-2.9045742)"><tspan
+       x="5.0382165"
+       y="13.830065"
+       id="tspan3">Л</tspan></text>
+  <text
+     xml:space="preserve"
+     id="text10-8"
+     style="font-weight:bold;font-size:10.6667px;font-family:'Nimbus Sans';-inkscape-font-specification:'Nimbus Sans Bold';text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect10-4);display:inline;fill:#ffffff"
+     transform="matrix(1.409283,0,0,1.409283,3.5635945,9.072532)"><tspan
+       x="4.227545"
+       y="13.830065"
+       id="tspan4">Ф</tspan></text>
+</svg>
