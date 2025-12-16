@@ -32,10 +32,87 @@
       />
     </svg>
   </button>
+  <button
+    class="relative flex items-center justify-center text-gray-500 transition-colors bg-white border border-gray-200 rounded-full hover:text-dark-900 h-11 w-11 hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white"
+    @click="downloadReport"
+  >
+     <svg
+      class="hidden dark:block"
+      width="800px"
+      height="800px"
+      viewBox="-0.5 0 25 25"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M8.06995 11.41L11.7899 14.92C11.9099 15.03 12.09 15.03 12.21 14.92L15.94 11.41"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M12 12V5"
+        stroke="currentColor"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M17.93 13H21C21.28 13 21.5 13.22 21.5 13.5V19.5C21.5 19.78 21.28 20 21 20H3C2.72 20 2.5 19.78 2.5 19.5V13.5C2.5 13.22 2.72 13 3 13H6.06998"
+        stroke="currentColor"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+
+    <svg
+      class="dark:hidden"
+      width="800px"
+      height="800px"
+      viewBox="-0.5 0 25 25"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M8.06995 11.41L11.7899 14.92C11.9099 15.03 12.09 15.03 12.21 14.92L15.94 11.41"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M12 12V5"
+        stroke="currentColor"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M17.93 13H21C21.28 13 21.5 13.22 21.5 13.5V19.5C21.5 19.78 21.28 20 21 20H3C2.72 20 2.5 19.78 2.5 19.5V13.5C2.5 13.22 2.72 13 3 13H6.06998"
+        stroke="currentColor"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  </button>
 </template>
 
 <script setup>
 import { useTheme } from '../layout/ThemeProvider.vue'
+import html2canvas from 'html2canvas-pro'
+const downloadReport = () => {
+  const element = document.getElementById('report')
+  console.log(element)
+  html2canvas(element).then((canvas) => {
+    const link = document.createElement('a')
+    link.download = 'report.png'
+    link.href = canvas.toDataURL()
+    link.click()
+  })
+}
 
 const { toggleTheme } = useTheme()
 </script>

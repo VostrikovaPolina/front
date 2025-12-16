@@ -12,13 +12,13 @@ export default defineConfig({
     vue(),
     vueJsx(),
     vueDevTools({
-      launchEditor: 'webstorm',
+      launchEditor: '/home/bulbaman/.local/share/JetBrains/Toolbox/scripts/webstorm',
     }),
     // Inspector()
   ],
   resolve: {
     alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url))
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
 })
