@@ -33,7 +33,6 @@
     "vue-kanban": "^1.8.0",
     "vue-router": "^4.5.0",
     "vue3-apexcharts": "^1.8.0",
-    "vue3-pdfmake-v2": "^1.0.0",
     "vuedraggable": "^4.1.0",
     "vuevectormap": "^2.0.1"
   },
