@@ -226,16 +226,22 @@
                       >
                     </div>
                     <!-- Button -->
-                    <div>
-                      <button
-                        type="submit"
-                        class="flex items-center justify-center w-full px-4 py-3 text-sm font-medium text-white transition rounded-lg bg-brand-500 shadow-theme-xs hover:bg-brand-600"
-                      >
-                        Sign In
-                      </button>
-                    </div>
+<!--                    <div>-->
+<!--                      <button-->
+<!--                        type="submit"-->
+<!--                        class="flex items-center justify-center w-full px-4 py-3 text-sm font-medium text-white transition rounded-lg bg-brand-500 shadow-theme-xs hover:bg-brand-600"-->
+<!--                      >-->
+<!--                        Sign In-->
+<!--                      </button>-->
+<!--                    </div>-->
                   </div>
                 </form>
+                <button
+                  class="flex items-center justify-center w-full px-4 py-3 text-sm font-medium text-white transition rounded-lg bg-brand-500 shadow-theme-xs hover:bg-brand-600"
+                  @click="handleSubmit"
+                >
+                  Войти
+                </button>
                 <div class="mt-5">
                   <p
                     class="text-sm font-normal text-center text-gray-700 dark:text-gray-400 sm:text-start"
@@ -276,6 +282,7 @@
 import { ref } from 'vue'
 import CommonGridShape from '@/components/common/CommonGridShape.vue'
 import FullScreenLayout from '@/components/layout/FullScreenLayout.vue'
+import router from '@/router'
 const email = ref('')
 const password = ref('')
 const showPassword = ref(false)
@@ -292,5 +299,17 @@ const handleSubmit = () => {
     password: password.value,
     keepLoggedIn: keepLoggedIn.value,
   })
+  if (email.value === 'admin@example.ru') {
+    localStorage.setItem('isAdmin', 'true')
+    router.push('/admin')
+  } else if (email.value === 'ivan@example.ru') {
+    localStorage.setItem('isAdmin', 'false')
+    router.push('/')
+  } else {
+    console.log(email.value)
+    console.log(router.getRoutes())
+    // router.push('/')
+    // return
+  }
 }
 </script>

@@ -36,7 +36,7 @@
               </template>
               <HorizontalDots v-else />
             </h2>
-            <ul class="flex flex-col gap-4">
+            <ul v-if="notAdmin" class="flex flex-col gap-4">
               <li v-for="(item, index) in menuGroup.items" :key="item.name">
                 <button v-if="item.subItems" @click="toggleSubmenu(groupIndex, index)" :class="[
                   'menu-item group w-full',
@@ -168,6 +168,7 @@ import BoxCubeIcon from "@/icons/BoxCubeIcon.vue";
 import { useSidebar } from "@/composables/useSidebar";
 
 const route = useRoute();
+const notAdmin = !localStorage.getItem("isAdmin");
 
 const { isExpanded, isMobileOpen, isHovered, openSubmenu } = useSidebar();
 
