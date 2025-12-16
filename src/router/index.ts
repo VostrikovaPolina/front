@@ -140,6 +140,14 @@ const router = createRouter({
         title: 'Signup',
       },
     },
+    {
+      path: '/download',
+      name: 'Download',
+      component: () => import('../views/Download.vue'),
+      meta: {
+        title: 'Отчеты в pdf',
+      },
+    },
   ],
 })
 
