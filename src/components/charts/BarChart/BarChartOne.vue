@@ -68,7 +68,7 @@ const chartOptions = ref({
   plotOptions: {
     bar: {
       horizontal: false,
-      columnWidth: '50%',
+      columnWidth: '100%',
       borderRadius: 5,
       borderRadiusApplication: 'end',
     },
