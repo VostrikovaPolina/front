@@ -53,7 +53,7 @@ const router = createRouter({
     },
     {
       path: '/bar-chart',
-      name: 'Bar Chart',
+      name: 'Расходы по суткам',
       component: () => import('../views/Chart/BarChart/BarChart.vue'),
     },
     {

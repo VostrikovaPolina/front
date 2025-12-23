@@ -179,6 +179,7 @@ import { useRoute } from 'vue-router'
 
 import {
   GridIcon,
+  BarChartIcon,
   CalenderIcon,
   UserCircleIcon,
   ChatIcon,
@@ -247,6 +248,7 @@ const menuGroups = [
     title: 'Остальное',
     items: [
       { icon: PieChartIcon, name: 'Распределение расходов', path: '/pie-chart', pro: false },
+          { icon:BarChartIcon, name: 'Расходы и поступления по суткам', path: '/bar-chart', pro: false },
       // {
       //   icon: PieChartIcon,
       //   name: 'Диаграммы',

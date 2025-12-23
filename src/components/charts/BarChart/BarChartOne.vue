@@ -1,7 +1,7 @@
 <template>
   <div class="max-w-full overflow-x-auto custom-scrollbar">
     <div id="chartOne" class="-ml-5 min-w-[650px] xl:min-w-full pl-2">
-      <VueApexCharts type="bar" height="180" :options="chartOptions" :series="series" />
+      <VueApexCharts type="bar" height="600" :options="chartOptions" :series="series" />
     </div>
   </div>
 </template>
@@ -12,13 +12,52 @@ import VueApexCharts from 'vue3-apexcharts'
 
 const series = ref([
   {
-    name: 'Sales',
-    data: [168, 385, 201, 298, 187, 195, 291, 110, 215, 390, 280, 112],
+    name: 'Поступления',
+    data: [
+      '0',
+      '0',
+      '0',
+      '0',
+      '25391',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+      '25391',
+      '0',
+      '0',
+      '0',
+      '0',
+      '0',
+    ],
+  },
+  {
+    name: 'Расходы',
+    data: [
+      1508, 961, 2497, 208, 1633, 30, 720, 67, 6110, 275, 1209, 2396, 1565, 1053, 1081, 2688, 192,
+      1549, 896, 862, 28, 902, 1064, 385, 1181, 2732, 992, 233, 3872, 1403, 67,
+    ],
   },
 ])
 
 const chartOptions = ref({
-  colors: ['#465fff'],
+  colors: ['#465fff', '#ff5500'],
   chart: {
     fontFamily: 'Outfit, sans-serif',
     type: 'bar',
@@ -29,7 +68,7 @@ const chartOptions = ref({
   plotOptions: {
     bar: {
       horizontal: false,
-      columnWidth: '39%',
+      columnWidth: '50%',
       borderRadius: 5,
       borderRadiusApplication: 'end',
     },
@@ -44,18 +83,38 @@ const chartOptions = ref({
   },
   xaxis: {
     categories: [
-      'Jan',
-      'Feb',
-      'Mar',
-      'Apr',
-      'May',
-      'Jun',
-      'Jul',
-      'Aug',
-      'Sep',
-      'Oct',
-      'Nov',
-      'Dec',
+      '0',
+      '1',
+      '2',
+      '3',
+      '4',
+      '5',
+      '6',
+      '7',
+      '8',
+      '9',
+      '10',
+      '11',
+      '12',
+      '13',
+      '14',
+      '15',
+      '16',
+      '17',
+      '18',
+      '19',
+      '20',
+      '21',
+      '22',
+      '23',
+      '24',
+      '25',
+      '26',
+      '27',
+      '28',
+      '29',
+      '30',
+      '31',
     ],
     axisBorder: {
       show: false,
