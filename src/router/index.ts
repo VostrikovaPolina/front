@@ -57,6 +57,11 @@ const router = createRouter({
       component: () => import('../views/Chart/BarChart/BarChart.vue'),
     },
     {
+      path: '/pie-chart',
+      name: 'Круговая диаграмма',
+      component: () => import('../views/Chart/PieChart/PieChart.vue'),
+    },
+    {
       path: '/alerts',
       name: 'Alerts',
       component: () => import('../views/UiElements/Alerts.vue'),
