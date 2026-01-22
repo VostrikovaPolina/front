@@ -226,14 +226,14 @@
                       >
                     </div>
                     <!-- Button -->
-<!--                    <div>-->
-<!--                      <button-->
-<!--                        type="submit"-->
-<!--                        class="flex items-center justify-center w-full px-4 py-3 text-sm font-medium text-white transition rounded-lg bg-brand-500 shadow-theme-xs hover:bg-brand-600"-->
-<!--                      >-->
-<!--                        Sign In-->
-<!--                      </button>-->
-<!--                    </div>-->
+                    <!--                    <div>-->
+                    <!--                      <button-->
+                    <!--                        type="submit"-->
+                    <!--                        class="flex items-center justify-center w-full px-4 py-3 text-sm font-medium text-white transition rounded-lg bg-brand-500 shadow-theme-xs hover:bg-brand-600"-->
+                    <!--                      >-->
+                    <!--                        Sign In-->
+                    <!--                      </button>-->
+                    <!--                    </div>-->
                   </div>
                 </form>
                 <button
@@ -278,7 +278,7 @@
   </FullScreenLayout>
 </template>
 
-<script setup lang="ts">
+<script setup lang="js">
 import { ref } from 'vue'
 import CommonGridShape from '@/components/common/CommonGridShape.vue'
 import FullScreenLayout from '@/components/layout/FullScreenLayout.vue'
@@ -292,6 +292,26 @@ const togglePasswordVisibility = () => {
   showPassword.value = !showPassword.value
 }
 
+localStorage.setItem('currentUser', null)
+
+let userdata = JSON.parse(localStorage.getItem('userdata'))
+if (userdata == null) {
+  userdata = {
+    'admin@example.ru': {
+      firstName: 'Админ',
+      lastName: 'Админович',
+      password: '123456',
+    },
+    'ivan@example.ru': {
+      firstName: 'Иван',
+      lastName: 'Иванов',
+      password: '123456',
+    },
+  }
+  localStorage.setItem('userdata', JSON.stringify(userdata))
+}
+console.log(userdata)
+
 const handleSubmit = () => {
   // Handle form submission
   console.log('Form submitted', {
@@ -299,17 +319,13 @@ const handleSubmit = () => {
     password: password.value,
     keepLoggedIn: keepLoggedIn.value,
   })
-  if (email.value === 'admin@example.ru') {
-    localStorage.setItem('isAdmin', 'true')
-    router.push('/admin')
-  } else if (email.value === 'ivan@example.ru') {
-    localStorage.setItem('isAdmin', 'false')
+
+  console.log(userdata)
+
+  const currentUserdata = userdata[email.value]
+  if (currentUserdata.password === password.value) {
+    localStorage.setItem('currentUser', email.value)
     router.push('/')
-  } else {
-    console.log(email.value)
-    console.log(router.getRoutes())
-    // router.push('/')
-    // return
   }
 }
 </script>

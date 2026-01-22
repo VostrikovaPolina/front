@@ -1,22 +1,26 @@
 <template>
   <div
-    class="rounded-2xl border border-gray-200 bg-white px-5 pb-5 pt-5 dark:border-gray-800 dark:bg-white/[0.03] sm:px-6 sm:pt-6">
+    class="rounded-2xl border border-gray-200 bg-white px-5 pb-5 pt-5 dark:border-gray-800 dark:bg-white/[0.03] sm:px-6 sm:pt-6"
+  >
     <div class="flex flex-col gap-5 mb-6 sm:flex-row sm:justify-between">
       <div class="w-full">
         <h3 class="text-lg font-semibold text-gray-800 dark:text-white/90">Статистика</h3>
-        <p class="mt-1 text-gray-500 text-theme-sm dark:text-gray-400">
-          Расходы по месяцам
-        </p>
+        <p class="mt-1 text-gray-500 text-theme-sm dark:text-gray-400">Расходы по месяцам</p>
       </div>
 
       <div class="relative">
         <div class="inline-flex items-center gap-0.5 rounded-lg bg-gray-100 p-0.5 dark:bg-gray-900">
-          <button v-for="option in options" :key="option.value" @click="selected = option.value" :class="[
-            selected === option.value
-              ? 'shadow-theme-xs text-gray-900 dark:text-white bg-white dark:bg-gray-800'
-              : 'text-gray-500 dark:text-gray-400',
-            'px-3 py-2 font-medium rounded-md text-theme-sm hover:text-gray-900 hover:shadow-theme-xs dark:hover:bg-gray-800 dark:hover:text-white',
-          ]">
+          <button
+            v-for="option in options"
+            :key="option.value"
+            @click="selected = option.value"
+            :class="[
+              selected === option.value
+                ? 'shadow-theme-xs text-gray-900 dark:text-white bg-white dark:bg-gray-800'
+                : 'text-gray-500 dark:text-gray-400',
+              'px-3 py-2 font-medium rounded-md text-theme-sm hover:text-gray-900 hover:shadow-theme-xs dark:hover:bg-gray-800 dark:hover:text-white',
+            ]"
+          >
             {{ option.label }}
           </button>
         </div>
@@ -30,7 +34,7 @@
   </div>
 </template>
 
-<script setup lang="ts">
+<script setup lang="js">
 import { ref } from 'vue'
 
 const options = [
@@ -42,14 +46,20 @@ const options = [
 const selected = ref('optionOne')
 import VueApexCharts from 'vue3-apexcharts'
 
+const currentUser = localStorage.getItem('currentUser')
+let necessaryExpensesData = JSON.parse(localStorage.getItem('necessaryExpensesData'))
+
+
+const unnecessaryExpensesData = JSON.parse(localStorage.getItem('expensesData'))
+
 const series = ref([
   {
     name: 'Расходы',
-    data: [50180, 40190, 45170, 56160, 43175, 49165, 40170, 43205, 46230, 30210, 44011, 40359],
+    data: unnecessaryExpensesData[currentUser],
   },
   {
     name: 'Необходимые',
-    data: [20180, 20190, 25170, 26160, 23175, 29165, 20170, 23205, 26230, 20210, 20226, 20359],
+    data: necessaryExpensesData[currentUser],
   },
 ])
 
